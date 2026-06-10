@@ -1,0 +1,10 @@
+# Do not publish evidence files
+evidence/raw/*
+!evidence/raw/README.md
+
+evidence/working/*
+!evidence/working/README.md
+
+# Optional temporary files
+tmp/
+*.tmp

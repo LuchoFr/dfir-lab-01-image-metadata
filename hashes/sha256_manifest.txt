@@ -1,0 +1,2 @@
+2c271c7513c779a3a71ef582ee77bae2f1ed53b14dad0939464e98d17eca431f  evidence/raw/foto-case-1.jpg
+2c271c7513c779a3a71ef582ee77bae2f1ed53b14dad0939464e98d17eca431f  evidence/working/foto-case-1-working.jpg

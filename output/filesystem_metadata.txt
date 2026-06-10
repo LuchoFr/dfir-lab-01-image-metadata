@@ -1,0 +1,8 @@
+  Fichero: evidence/working/foto-case-1-working.jpg
+  Tamaño: 128095    	Bloques: 256        Bloque E/S: 4096   fichero regular
+Device: 8,2	Inode: 4326572     Links: 1
+Acceso: (0444/-r--r--r--)  Uid: ( 1000/ luciano)   Gid: ( 1000/ luciano)
+Acceso: 2026-06-09 21:27:26.682198620 -0300
+Modificación: 2026-06-09 21:27:26.680990848 -0300
+      Cambio: 2026-06-09 21:27:26.681882906 -0300
+    Creación: 2026-06-09 21:27:26.679198543 -0300
